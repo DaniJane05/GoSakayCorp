@@ -1,0 +1,6 @@
+{
+  "name": "PurpleFleet TNVS System",
+  "description": "A TNVS and rental fleet management system for tracking vehicle usage (Time In / Time Out), rental payments, company commissions, car owner payouts, maintenance tickets, and simulated live GPS locations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
